@@ -6,7 +6,7 @@ print(c)
 ```
 ```
 Traceback (most recent call last) :
-    File 'main.py' , in line 3
+    File 'main.py' , line 3, in <module>
         print(c)
               ^
     NameError: Name 'c' is not defined
@@ -25,7 +25,7 @@ stdout.write("Hello world")
 ```
 ```
 Traceback (most recent call last) :
-    File 'main.py' , in line 2
+    File 'main.py' , line 2, in <module>
         stdout.write("Hello world")
         ^
     NameError: Name 'stdout' is not defined
