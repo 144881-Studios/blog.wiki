@@ -45,3 +45,14 @@ Correct code 3:
 from sys import stdout
 stdout.write("Hello world")
 ```
+# 3.
+```python
+import os
+```
+```
+Traceback (most recent call last):
+    File 'main.py' , line 1, in <module>
+        import os
+OSError: errno 12
+```
+Check your device is an iOS device.
